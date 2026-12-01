@@ -1,6 +1,6 @@
 # Build and run merchant. The image is the portable half of the deal: the same artefact runs from a
 # systemd unit on the host that built it, or on a host holding nothing but Docker and a token.
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 # .editorconfig comes along because the analyzers and style rules run as part of the build: without
